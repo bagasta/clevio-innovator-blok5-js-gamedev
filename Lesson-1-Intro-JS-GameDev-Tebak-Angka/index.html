@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tebak Angka Kiko</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="kartu">
+    <h1>Tebak Angka Kiko</h1>
+    <p class="sub">Tebak angka rahasia <b>1</b> sampai <b>100</b>!</p>
+
+    <img id="kiko" src="assets/character_green_idle.png" alt="Kiko">
+
+    <div id="nyawa"></div>
+
+    <p id="pesan">Ketik tebakanmu lalu klik Tebak!</p>
+
+    <div class="baris">
+      <input id="inputTebakan" type="number" min="1" max="100" placeholder="1 - 100">
+      <button id="tombolTebak">Tebak!</button>
+    </div>
+
+    <p id="riwayat">Tebakanmu: -</p>
+    <button id="tombolUlang" class="ulang">Main Lagi</button>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
